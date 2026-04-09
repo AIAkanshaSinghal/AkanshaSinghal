@@ -1,7 +1,7 @@
 # AkanshaSinghal
 # Cellulose Acetate Pickering Emulsions for Sustainable Agriculture
 
-**Graduate Researcher — Dr. Saad Khan's Lab, NC State University**
+**Graduate Student Researcher — Dr. Saad Khan's Lab, NC State University**
 *Department of Chemical & Biomolecular Engineering, 911 Partners Way, Raleigh, NC 27606*
 *May 2025 – Present*
 
